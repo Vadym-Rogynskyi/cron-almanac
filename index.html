@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cron Almanac</title>
+<meta name="description" content="Turn a cron schedule into a printed-almanac year: every run marked on a calendar, in words, with the clashes called out.">
+<meta property="og:title" content="Cron Almanac">
+<meta property="og:description" content="Turn a cron schedule into a printed-almanac year: every run marked on a calendar, in words, with the clashes called out.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/cron-almanac/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/cron-almanac/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F6B45">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><h1>Cron<br>Almanac</h1><div class="ex"><label for="x">Schedule: minute, hour, day, month, weekday</label><input id="x" spellcheck="false" autocapitalize="off"><span>In your time zone, <span id="tz"></span></span></div></header><p class="say" id="say" aria-live="polite"></p>
+<main><section><div class="pre" id="pre"></div><h2 id="yh"></h2><div class="yr" id="yr"></div></section><aside><h2>Pick the times</h2><div class="pk" id="pk"></div><h2 style="margin-top:30px">Next ten runs</h2><ol id="nx"></ol><div class="cmp"><h2>Compare a second job</h2><input id="y" placeholder="0 9 1 * *" aria-label="Second schedule" spellcheck="false"><p id="ov" style="margin-top:10px"></p></div></aside></main>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
